@@ -52,3 +52,8 @@ def is_leap_year(year):
 print(is_leap_year(2000))
 print(is_leap_year(1900))
 print(is_leap_year(2024))
+
+a = 7
+b = 10 
+c = a + b
+print(c)
